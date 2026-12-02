@@ -1,9 +1,11 @@
 # Zyrlaunch Arcade
 
-A static browser-game hub hosted on Cloudflare Pages. The main page links to the Shrish page and browser games, including Reflex Timer, Tap Rush, Memory Match, and Tic-Tac-Toe. It also links to the official Minecraft site and Roblox RIVALS game.
+A static browser-game hub hosted on Cloudflare Pages. It includes a linked Shrish page with a Minecraft command helper and browser-only local Minecraft-style chat.
+
+The chat messages are stored locally in each browser. This site cannot execute Minecraft commands or send chat to a Minecraft server. Those features require a Minecraft server plugin/mod and a secure backend connection.
 
 ## Cloudflare Pages
 
-This repository contains static HTML, CSS, and JavaScript files in the repository root. In Cloudflare Pages, use the repository root (`/`) as the build output directory and leave the build command empty. No framework or build step is required.
-
-Minecraft and Roblox RIVALS are third-party games; their links open on their respective platforms. Zyrlaunch does not reproduce those games.
+Repository root: `/`  
+Build command: none  
+Build output directory: `/`
